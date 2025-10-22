@@ -1,0 +1,20 @@
+
+]
+java:S1220""Move this file to a named package.8¥Á¨Û 3J$022fbf91-d567-4ae3-b582-1f2f2ff67807
+r	java:S106"+Replace this use of System.out by a logger.( ©©ûùÿÿÿÿ8­Á¨Û 3J$101fead1-ef1b-44cc-a412-b4b2453dc89a
+¡
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€8­Á¨Û 3J$c13b5b69-f578-49ff-b993-df57b6c6570f
+l
+java:S2140")Use "java.util.Random.nextInt()" instead.(şìÿ‡8®Á¨Û 3J$37147681-f93b-4cf4-8639-a6c8c801ff33
+r	java:S106"+Replace this use of System.out by a logger.(Û‘áÈıÿÿÿÿ8®Á¨Û 3J$eebc2980-5241-4251-87ec-399323755813
+r	java:S106("+Replace this use of System.out by a logger.(êèåøÿÿÿÿ8°Á¨Û 3J$ac029ee3-d1d9-4948-8cc5-2e69238170a3
+r	java:S106*"+Replace this use of System.out by a logger.(Ã¦‰ãÿÿÿÿÿ8°Á¨Û 3J$2156a370-9c46-4848-9042-9783aa9f6607
+¡
+java:S2142/"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€8±Á¨Û 3J$4e48f49c-52a7-4211-82ca-88e7ff9d8f12
+m	java:S1062"+Replace this use of System.out by a logger.(’Ì¬á8±Á¨Û 3J$23fe8920-8b1d-4dc5-b050-5275fd8ecd14
+r	java:S1064"+Replace this use of System.out by a logger.(ó²†úÿÿÿÿ8±Á¨Û 3J$ff33301f-897e-441e-9dbb-2471e2e488a4
+¡
+java:S2142S"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€8³Á¨Û 3J$0faf6fa4-4f18-4c65-ad78-e330ee763b8e
+m	java:S106W"+Replace this use of System.out by a logger.(ÇãÊ®8´Á¨Û 3J$34cd5a0a-2a10-41d8-a11b-b31143944bd2
+i
+java:S1128"&Remove this unused import 'java.util'.(Î€ŒÙ8µÁ¨Û 3J$c49459fe-9d77-4b39-893c-8a98d9396ce7
